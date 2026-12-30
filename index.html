@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Foodieland</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navigation bar -->
+<nav class="navbar navbar-expand-lg border-bottom py-3">
+  <div class="container">
+    <a class="navbar-brand logo" href="index.html">Foodieland.</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Open menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav mx-auto gap-lg-4">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="recipe.html">Recipes</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#about">About us</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main>
+<!-- Hero banner -->
+<section class="container mt-4">
+  <div class="soft-box row g-0 align-items-center overflow-hidden">
+    <div class="col-lg-6 p-4 p-md-5">
+      <span class="badge bg-white text-dark mb-3">📋 Hot Recipes</span>
+      <h1>Spicy delicious chicken wings</h1>
+      <p class="text-muted">Crispy wings tossed in a sticky chilli sauce. They are crunchy outside, juicy inside and ready in about 30 minutes, which makes them great for sharing with friends.</p>
+      <p>⏱ 30 Minutes &nbsp; 🍴 Chicken</p>
+      <p><strong>John Smith</strong><br><small class="text-muted">15 March 2022</small></p>
+      <a href="recipe.html" class="btn btn-dark">View Recipe</a>
+    </div>
+    <div class="col-lg-6">
+<div class="photo ratio ratio-1x1">
+  <img src="images/hero.jpg" alt="Hero">
+</div>
+    </div>
+  </div>
+</section>
+
+<!-- Categories -->
+<section class="container section">
+  <h2 class="mb-4">Categories</h2>
+  <div class="row g-3 text-center">
+<div class="col-4 col-lg-2">
+<div class="photo cutout ratio ratio-1x1">
+  <img src="images/breakfast.png" alt="Breakfast">
+</div>
+<p class="fw-semibold mt-2">Breakfast</p>
+</div>
+<div class="col-4 col-lg-2">
+<div class="photo cutout ratio ratio-1x1">
+  <img src="images/vegan.png" alt="Vegan">
+</div>
+<p class="fw-semibold mt-2">Vegan</p>
+</div>
+<div class="col-4 col-lg-2">
+<div class="photo cutout ratio ratio-1x1">
+  <img src="images/meat.png" alt="Meat">
+</div>
+<p class="fw-semibold mt-2">Meat</p>
+</div>
+<div class="col-4 col-lg-2">
+<div class="photo cutout ratio ratio-1x1">
+  <img src="images/dessert.png" alt="Dessert">
+</div>
+<p class="fw-semibold mt-2">Dessert</p>
+</div>
+<div class="col-4 col-lg-2">
+<div class="photo cutout ratio ratio-1x1">
+  <img src="images/lunch.png" alt="Lunch">
+</div>
+<p class="fw-semibold mt-2">Lunch</p>
+</div>
+<div class="col-4 col-lg-2">
+<div class="photo cutout ratio ratio-1x1">
+  <img src="images/chocolate.png" alt="Chocolate">
+</div>
+<p class="fw-semibold mt-2">Chocolate</p>
+</div>
+  </div>
+</section>
+<!-- Recipe cards -->
+<section class="container section">
+<h2 class="text-center mb-3">Simple and tasty recipes</h2>
+<p class="text-center text-muted mb-5">Easy dishes made with everyday ingredients. Pick a recipe, check the cooking time and start with whatever you feel like eating today.</p>
+<div class="row g-4">
+<div class="col-12 col-sm-6 col-lg-4">
+  <div class="recipe-card">
+    <div class="photo ratio ratio-4x3">
+  <img src="images/burger.jpg" alt="Burger">
+</div>
+    <h3><a href="recipe.html">Juicy Wagyu Beef Cheeseburger</a></h3>
+    <p class="small">⏱ 30 Minutes &nbsp; 🍴 Snack</p>
+  </div>
+</div>
+<div class="col-12 col-sm-6 col-lg-4">
+  <div class="recipe-card">
+    <div class="photo ratio ratio-4x3">
+  <img src="images/salmon.jpg" alt="Salmon">
+</div>
+    <h3><a href="recipe.html">Lime Roasted Salmon</a></h3>
+    <p class="small">⏱ 30 Minutes &nbsp; 🍴 Fish</p>
+  </div>
+</div>
+<div class="col-12 col-sm-6 col-lg-4">
+  <div class="recipe-card">
+    <div class="photo ratio ratio-4x3">
+  <img src="images/pancake.jpg" alt="Pancake">
+</div>
+    <h3><a href="recipe.html">Strawberry Oatmeal Pancake</a></h3>
+    <p class="small">⏱ 30 Minutes &nbsp; 🍴 Breakfast</p>
+  </div>
+</div>
+<div class="col-12 col-sm-6 col-lg-4">
+  <div class="recipe-card">
+    <div class="photo ratio ratio-4x3">
+  <img src="images/mayo-salad.jpg" alt="Mayo salad">
+</div>
+    <h3><a href="recipe.html">Healthy Mayonnaise Salad</a></h3>
+    <p class="small">⏱ 30 Minutes &nbsp; 🍴 Healthy</p>
+  </div>
+</div>
+<div class="col-12 col-sm-6 col-lg-4">
+  <div class="recipe-card">
+    <div class="photo ratio ratio-4x3">
+  <img src="images/meatballs.jpg" alt="Meatballs">
+</div>
+    <h3><a href="recipe.html">Chicken Meatballs with Cheese</a></h3>
+    <p class="small">⏱ 30 Minutes &nbsp; 🍴 Meat</p>
+  </div>
+</div>
+<div class="col-12 col-sm-6 col-lg-4">
+  <div class="recipe-card">
+    <div class="photo ratio ratio-4x3">
+  <img src="images/ad.jpg" alt="Ad">
+</div>
+    <h3><a href="recipe.html">Advertisement</a></h3>
+    <p class="small">⏱ 30 Minutes &nbsp; 🍴 Ad</p>
+  </div>
+</div>
+<div class="col-12 col-sm-6 col-lg-4">
+  <div class="recipe-card">
+    <div class="photo ratio ratio-4x3">
+  <img src="images/fruit-pancake.jpg" alt="Fruit pancake">
+</div>
+    <h3><a href="recipe.html">Fruity Pancake with Orange</a></h3>
+    <p class="small">⏱ 30 Minutes &nbsp; 🍴 Sweet</p>
+  </div>
+</div>
+<div class="col-12 col-sm-6 col-lg-4">
+  <div class="recipe-card">
+    <div class="photo ratio ratio-4x3">
+  <img src="images/chicken-rice.jpg" alt="Chicken rice">
+</div>
+    <h3><a href="recipe.html">One Pot Chicken and Rice</a></h3>
+    <p class="small">⏱ 30 Minutes &nbsp; 🍴 Snack</p>
+  </div>
+</div>
+<div class="col-12 col-sm-6 col-lg-4">
+  <div class="recipe-card">
+    <div class="photo ratio ratio-4x3">
+  <img src="images/pasta.jpg" alt="Pasta">
+</div>
+    <h3><a href="recipe.html">Creamy Chicken and Bacon Pasta</a></h3>
+    <p class="small">⏱ 30 Minutes &nbsp; 🍴 Noodles</p>
+  </div>
+</div>
+</div>
+</section>
+
+<!-- Chef section -->
+<section class="container section row g-4 align-items-center mx-auto">
+  <div class="col-lg-6">
+    <h2>Everyone can be a chef in their own kitchen</h2>
+    <p class="text-muted">You do not need special training to cook well. With fresh ingredients, clear steps and a little practice, anyone can make a good meal at home.</p>
+    <a href="blog.html" class="btn btn-dark">Learn More</a>
+  </div>
+  <div class="col-lg-6">
+<div class="photo cutout ratio ratio-4x3">
+  <img src="images/chef.png" alt="Chef">
+</div>
+  </div>
+</section>
+<!-- Instagram -->
+<section class="soft-box section py-5">
+<div class="container">
+<h2 class="text-center mb-3">Check out @foodieland on Instagram</h2>
+<p class="text-center text-muted mb-5">See what we are cooking this week, pick up quick kitchen tips and share photos of the dishes you make.</p>
+<div class="row g-3">
+<div class="col-6 col-lg-3">
+<div class="bg-white p-2">
+<div class="photo ratio ratio-1x1">
+  <img src="images/insta1.jpg" alt="Insta">
+</div>
+<p class="small mt-2 mb-0">♡ 💬 @foodieland</p>
+</div>
+</div>
+<div class="col-6 col-lg-3">
+<div class="bg-white p-2">
+<div class="photo ratio ratio-1x1">
+  <img src="images/insta2.jpg" alt="Insta">
+</div>
+<p class="small mt-2 mb-0">♡ 💬 @foodieland</p>
+</div>
+</div>
+<div class="col-6 col-lg-3">
+<div class="bg-white p-2">
+<div class="photo ratio ratio-1x1">
+  <img src="images/insta3.jpg" alt="Insta">
+</div>
+<p class="small mt-2 mb-0">♡ 💬 @foodieland</p>
+</div>
+</div>
+<div class="col-6 col-lg-3">
+<div class="bg-white p-2">
+<div class="photo ratio ratio-1x1">
+  <img src="images/insta4.jpg" alt="Insta">
+</div>
+<p class="small mt-2 mb-0">♡ 💬 @foodieland</p>
+</div>
+</div>
+</div>
+<div class="text-center mt-4"><a href="https://instagram.com" class="btn btn-dark">Visit Our Instagram</a></div>
+</div>
+</section>
+<section class="container section">
+<h2 class="text-center mb-3">Try this delicious recipe to make your day</h2>
+<p class="text-center text-muted mb-5">Try something new, from fresh salads to warm bowls of ramen. There is a dish here for a quick lunch or a relaxed family dinner.</p>
+<div class="row g-4">
+<div class="col-12 col-sm-6 col-lg-3">
+  <div class="recipe-card">
+    <div class="photo ratio ratio-4x3">
+  <img src="images/salad.jpg" alt="Salad">
+</div>
+    <h3><a href="recipe.html">Mixed Tropical Fruit Salad</a></h3>
+    <p class="small">⏱ 30 Minutes &nbsp; 🍴 Healthy</p>
+  </div>
+</div>
+<div class="col-12 col-sm-6 col-lg-3">
+  <div class="recipe-card">
+    <div class="photo ratio ratio-4x3">
+  <img src="images/burger.jpg" alt="Burger">
+</div>
+    <h3><a href="recipe.html">Juicy Wagyu Beef Cheeseburger</a></h3>
+    <p class="small">⏱ 30 Minutes &nbsp; 🍴 Western</p>
+  </div>
+</div>
+<div class="col-12 col-sm-6 col-lg-3">
+  <div class="recipe-card">
+    <div class="photo ratio ratio-4x3">
+  <img src="images/fried-rice.jpg" alt="Fried rice">
+</div>
+    <h3><a href="recipe.html">Healthy Japanese Fried Rice</a></h3>
+    <p class="small">⏱ 30 Minutes &nbsp; 🍴 Healthy</p>
+  </div>
+</div>
+<div class="col-12 col-sm-6 col-lg-3">
+  <div class="recipe-card">
+    <div class="photo ratio ratio-4x3">
+  <img src="images/taco.jpg" alt="Taco">
+</div>
+    <h3><a href="recipe.html">Cauliflower Walnut Taco Meat</a></h3>
+    <p class="small">⏱ 30 Minutes &nbsp; 🍴 Eastern</p>
+  </div>
+</div>
+<div class="col-12 col-sm-6 col-lg-3">
+  <div class="recipe-card">
+    <div class="photo ratio ratio-4x3">
+  <img src="images/rainbow-salad.jpg" alt="Rainbow salad">
+</div>
+    <h3><a href="recipe.html">Rainbow Chicken Salad</a></h3>
+    <p class="small">⏱ 30 Minutes &nbsp; 🍴 Healthy</p>
+  </div>
+</div>
+<div class="col-12 col-sm-6 col-lg-3">
+  <div class="recipe-card">
+    <div class="photo ratio ratio-4x3">
+  <img src="images/sandwich.jpg" alt="Sandwich">
+</div>
+    <h3><a href="recipe.html">Barbeque Spicy Sandwich</a></h3>
+    <p class="small">⏱ 30 Minutes &nbsp; 🍴 Snack</p>
+  </div>
+</div>
+<div class="col-12 col-sm-6 col-lg-3">
+  <div class="recipe-card">
+    <div class="photo ratio ratio-4x3">
+  <img src="images/wraps.jpg" alt="Wraps">
+</div>
+    <h3><a href="recipe.html">Vegan Lettuce Wraps</a></h3>
+    <p class="small">⏱ 30 Minutes &nbsp; 🍴 Seafood</p>
+  </div>
+</div>
+<div class="col-12 col-sm-6 col-lg-3">
+  <div class="recipe-card">
+    <div class="photo ratio ratio-4x3">
+  <img src="images/soup.jpg" alt="Soup">
+</div>
+    <h3><a href="recipe.html">Chicken Ramen Soup</a></h3>
+    <p class="small">⏱ 30 Minutes &nbsp; 🍴 Japanese</p>
+  </div>
+</div>
+</div>
+</section>
+<!-- Newsletter box -->
+<section class="container section">
+  <div class="soft-box text-center p-4 p-md-5">
+    <h2>Deliciousness to your inbox</h2>
+    <p class="text-muted">Get new recipes, kitchen tips and meal ideas sent to your email.</p>
+    <form class="input-group subscribe mx-auto">
+      <input type="email" class="form-control" placeholder="Your email address..." aria-label="Email address">
+      <button type="button" class="btn btn-dark">Subscribe</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- Footer -->
+<footer class="container border-top py-4" id="about">
+  <div class="d-flex flex-column flex-md-row justify-content-between gap-3">
+    <div><span class="logo">Foodieland.</span><p class="text-muted mb-0">Simple recipes and cooking ideas for every home.</p></div>
+    <div class="d-flex flex-wrap gap-4"><a href="recipe.html">Recipes</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></div>
+  </div>
+  <p class="text-center text-muted small mt-4 mb-0">© 2026 Foodieland</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
